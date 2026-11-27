@@ -1248,10 +1248,6 @@ function dailyFrozenEntryForDate(key){
   function v2GlobalActivityText(a){
     const name=a?.name||a?.entryName||'';
     const trainer=a?.trainerName||'Trainer';
-    if(a?.type==='bought'){
-      const pokemon=v2FeedEntry(a)?.name||name||'Pokémon';
-      return `${trainer} just bought a ${String(pokemon).toLowerCase()} in the safari shop`;
-    }
     if(a?.type==='raid_caught'){
       return name
         ? `${trainer} caught ${name} after battling it in a raid${a?.shiny?' ✨':''}`
