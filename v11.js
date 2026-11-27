@@ -890,6 +890,7 @@ function dailyFrozenEntryForDate(key){
     const source=resolvedSource?.name||a?.sourceName||'';
     switch(a?.type){
       case 'caught': return name?(a?.shiny?`Caught a shiny ${name} ✨`:`Caught ${name}`):(a?.shiny?'Caught a shiny Pokémon ✨':'Caught a Pokémon');
+      case 'hatched': return name?`Hatched ${name.toLowerCase()} from an egg`:'Hatched a Pokémon from an egg';
       case 'raid_caught': return name?(a?.shiny?`Caught a shiny ${name} after battling it in a raid ✨`:`Caught ${name} after battling it in a raid`):'Caught a Pokémon after battling it in a raid';
       case 'shiny_caught': return name?`Found a shiny ${name} ✨`:'Found a shiny Pokémon ✨';
       case 'shiny_added': return name?`Added another shiny ${name} ✨`:'Added another shiny Pokémon ✨';
